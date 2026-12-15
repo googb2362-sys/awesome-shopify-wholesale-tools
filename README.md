@@ -36,7 +36,7 @@ A curated, practical 2026 directory of wholesale line sheet generators, B2B orde
 
 ## Local-First & Zero-Subscription CSV-to-PDF Tools
 
-- **[Line Sheet Maker](https://linesheetpdf.com)** — Browser-based CSV-to-PDF wholesale line sheet generator built for small brands. Supports raw [Shopify Products CSV](https://linesheetpdf.com/shopify-line-sheet-maker), [Etsy Listings CSV](https://linesheetpdf.com/etsy-line-sheet-maker), and Excel UTF-8 CSVs with zero manual column cleanup. Matches local product photos by SKU (or loads CSV image URLs on demand), calculates exact MSRP vs. wholesale discounts and MOQ, adds brand logos and Net 30 terms, and exports crisp true-vector A4 / US Letter PDFs. Runs 100% locally in your browser.
+- **[Line Sheet Maker](https://linesheetpdf.com)** — Browser-based CSV-to-PDF wholesale line sheet generator built for small brands. Supports raw [Shopify Products CSV](https://linesheetpdf.com/shopify-line-sheet-maker), [Etsy Listings CSV](https://linesheetpdf.com/etsy-wholesale-line-sheet), and Excel UTF-8 CSVs with zero manual column cleanup. Matches local product photos by SKU (or loads CSV image URLs on demand), calculates exact MSRP vs. wholesale discounts and MOQ, adds brand logos and Net 30 terms, and exports crisp true-vector A4 / US Letter PDFs. Runs 100% locally in your browser.
 
 ---
 
@@ -90,7 +90,7 @@ Retail buyers typically scan a wholesale line sheet in under 30 seconds. Make su
 ### Etsy
 1. Go to **Etsy Shop Manager → Settings → Options → Download Data**.
 2. Click **Download CSV** under *Currently for Sale Listings*.
-3. Note: Etsy exports often contain blank SKUs or comma-separated multi-SKUs (`TITLE`, `SKU`, `PRICE`, `IMAGE1`) — verify each row has a clean SKU before sending to stockists, or use a parser that handles blank Etsy SKUs automatically (such as [Line Sheet Maker for Etsy](https://linesheetpdf.com/etsy-line-sheet-maker)).
+3. Note: Etsy exports often contain blank SKUs or comma-separated multi-SKUs (`TITLE`, `SKU`, `PRICE`, `IMAGE1`) — verify each row has a clean SKU before sending to stockists, or use a parser that handles blank Etsy SKUs automatically (such as [Line Sheet Maker for Etsy](https://linesheetpdf.com/etsy-wholesale-line-sheet)).
 
 ---
 

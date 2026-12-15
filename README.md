@@ -78,6 +78,8 @@ Retail buyers typically scan a wholesale line sheet in under 30 seconds. Make su
 5. **MOQ & Case Packs**: Clear Minimum Order Quantity per SKU (e.g., `MOQ: 6 units` or `Case of 12`).
 6. **Footer Ordering Terms**: Opening order minimum (e.g., `$250`), reorder minimum, payment terms (`Prepaid first order / Net 30 on approval`), lead time, and shipping policy.
 
+**Free price check:** [Kit Wholesale tier quote](https://kit.chcbz.net/tools/wholesale-tier-order/) checks one SKU and currency at a time with all-units tiers. No signup or paid tier for the check; it excludes graduated pricing, tax, and freight.
+
 ---
 
 ## CSV Export Quick Guide (Shopify, Etsy & Excel)
